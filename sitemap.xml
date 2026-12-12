@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://YOUR-DOMAIN.com/index.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.com/products.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.com/services.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.com/packages.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.com/gallery.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.com/about.html</loc></url>
-<url><loc>https://YOUR-DOMAIN.com/contact.html</loc></url>
+<url><loc>https://sekar042.github.io/systech/</loc></url>
+<url><loc>https://sekar042.github.io/systech/products.html</loc></url>
+<url><loc>https://sekar042.github.io/systech/services.html</loc></url>
+<url><loc>https://sekar042.github.io/systech/packages.html</loc></url>
+<url><loc>https://sekar042.github.io/systech/gallery.html</loc></url>
+<url><loc>https://sekar042.github.io/systech/about.html</loc></url>
+<url><loc>https://sekar042.github.io/systech/contact.html</loc></url>
 </urlset>
