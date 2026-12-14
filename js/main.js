@@ -15,14 +15,14 @@ document.getElementById("menu").onclick=()=>document.getElementById("nav").class
 const P=[
 ["computers","Desktop Computers (all brands)","Branded and assembled PCs for home, office and labs","desktop.jpg"],
 ["computers","Laptops (all brands)","New laptops, upgrades and spares. Tell us the brand you want","laptop-lenovo.jpg"],
-["printers","Printers (all brands)","Inkjet, laser and ink tank printers","printer.svg"],
-["printers","Toner, Ink and Spares","Cartridges, toner and replacement parts","printer.svg"],
+["printers","Printers (all brands)","Inkjet, laser and ink tank printers","printer-product.svg"],
+["printers","Toner, Ink and Spares","Cartridges, toner and replacement parts","toner-spares.svg"],
 ["indoor","Indoor Dome Camera","2 MP / 5 MP, night vision, mic option","indoor-camera.jpg"],
 ["indoor","Wi-Fi Smart Camera","Phone app, 2-way audio, SD card slot","indoor-camera.jpg"],
 ["outdoor","Bullet Camera","Weatherproof IP66, IR night vision","outdoor-camera.jpg"],
 ["outdoor","PTZ / Color Night Camera","Rotating view, full colour at night","outdoor-camera.jpg"],
-["recorder","DVR (4 / 8 / 16 channel)","Works with analog and HD cameras","recorder.svg"],
-["recorder","NVR (IP camera recorder)","For IP cameras, up to 4K recording","recorder.svg"],
+["recorder","DVR (4 / 8 / 16 channel)","Works with analog and HD cameras","dvr.svg"],
+["recorder","NVR (IP camera recorder)","For IP cameras, up to 4K recording","nvr.svg"],
 ["accessories","Hard Disk (1 TB to 4 TB)","Surveillance-grade storage","hard-disk.svg"],
 ["accessories","Cables, Power Supply, Rack","Neat wiring and backup power","cables-rack.svg"]];
 const grid=document.getElementById("pgrid");

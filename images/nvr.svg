@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="title">
+  <title id="title">Network video recorder for IP camera system</title>
+  <rect width="320" height="200" fill="#eef2f8"/>
+  <rect x="190" y="35" width="97" height="71" rx="6" fill="#26364a"/>
+  <rect x="198" y="43" width="81" height="55" rx="3" fill="#0d1b2e"/>
+  <g fill="#1f6feb">
+    <rect x="203" y="48" width="22" height="18" rx="2"/><rect x="230" y="48" width="22" height="18" rx="2"/><rect x="257" y="48" width="17" height="18" rx="2"/>
+    <rect x="203" y="71" width="22" height="20" rx="2"/><rect x="230" y="71" width="22" height="20" rx="2"/><rect x="257" y="71" width="17" height="20" rx="2"/>
+  </g>
+  <path d="M62 112h199l23 18H39z" fill="#26364a"/>
+  <rect x="44" y="130" width="240" height="31" rx="5" fill="#34465c"/>
+  <rect x="57" y="139" width="44" height="12" rx="3" fill="#0d1b2e"/>
+  <text x="63" y="149" fill="#cfd8e6" font-family="Arial,sans-serif" font-size="9" font-weight="700">NVR</text>
+  <circle cx="123" cy="145" r="4" fill="#25d366"/>
+  <circle cx="137" cy="145" r="4" fill="#1f6feb"/>
+  <rect x="235" y="139" width="20" height="13" rx="2" fill="#0d1b2e"/>
+  <path d="M95 105v11m74-11v11m53-11v11" stroke="#1f6feb" stroke-width="3" stroke-dasharray="4 4"/>
+  <path d="M95 105h127" stroke="#1f6feb" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="95" cy="82" r="18" fill="#fff" stroke="#65758a" stroke-width="3"/>
+  <path d="M83 80h18l10 7v7H83z" fill="#34465c"/>
+  <circle cx="97" cy="87" r="5" fill="#1f6feb"/>
+  <circle cx="169" cy="82" r="18" fill="#fff" stroke="#65758a" stroke-width="3"/>
+  <path d="M157 80h18l10 7v7h-28z" fill="#34465c"/>
+  <circle cx="171" cy="87" r="5" fill="#1f6feb"/>
+</svg>
