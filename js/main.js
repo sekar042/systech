@@ -26,7 +26,7 @@ const P=[
 ["accessories","Hard Disk (1 TB to 4 TB)","Surveillance-grade storage","hard-disk.svg"],
 ["accessories","Cables, Power Supply, Rack","Neat wiring and backup power","cables-rack.svg"]];
 const grid=document.getElementById("pgrid");
-if(grid){const draw=c=>{grid.innerHTML=P.filter(p=>c=="all"||p[0]==c).map(p=>`<div class="card">${p[3]?`<img src="images/${p[3]}" alt="${p[1]}" loading="lazy">`:'<div class="ph">Add photo</div>'}<h3>${p[1]}</h3><p>${p[2]}</p><a class="btn sm" target="_blank" rel="noopener" href="${wa("Hello Systech, I want details of: "+p[1])}">Enquire on WhatsApp</a></div>`).join("")};
+if(grid){const draw=c=>{grid.innerHTML=P.filter(p=>c=="all"||p[0]==c).map(p=>`<div class="card">${p[3]?`<img src="images/${p[3]}?v=products-2" alt="${p[1]}" loading="lazy">`:'<div class="ph">Add photo</div>'}<h3>${p[1]}</h3><p>${p[2]}</p><a class="btn sm" target="_blank" rel="noopener" href="${wa("Hello Systech, I want details of: "+p[1])}">Enquire on WhatsApp</a></div>`).join("")};
 draw("all");document.querySelectorAll(".filters button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".filters button").forEach(x=>x.classList.remove("on"));b.classList.add("on");draw(b.dataset.c)})}
 const f=document.getElementById("quote");
 if(f)f.onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f));const er=f.querySelector(".err");
