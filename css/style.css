@@ -29,7 +29,7 @@ nav{display:flex;gap:20px}nav a{color:#cfd8e6;text-decoration:none;font-weight:6
 .filters button{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:#fff;cursor:pointer;font:inherit;font-weight:600}
 .filters .on{background:var(--navy);color:#fff;border-color:var(--navy)}
 form{display:grid;gap:12px}input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;font:inherit}
-label{font-weight:600;font-size:.95rem}.err{color:#c62828;font-size:.9rem}
+label{font-weight:600;font-size:.95rem}.err{color:#c62828;font-size:.9rem}.quote-status{color:#176b3a;font-weight:600}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
 footer{background:var(--navy);color:#b9c6d9;padding:40px 0 90px}footer a{color:#fff;text-decoration:none}
 footer .wrap{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}footer h3{color:#fff}
