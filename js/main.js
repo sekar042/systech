@@ -29,6 +29,6 @@ const grid=document.getElementById("pgrid");
 if(grid){const draw=c=>{grid.innerHTML=P.filter(p=>c=="all"||p[0]==c).map(p=>`<div class="card">${p[3]?`<img src="images/${p[3]}" alt="${p[1]}" loading="lazy">`:'<div class="ph">Add photo</div>'}<h3>${p[1]}</h3><p>${p[2]}</p><a class="btn sm" target="_blank" rel="noopener" href="${wa("Hello Systech, I want details of: "+p[1])}">Enquire on WhatsApp</a></div>`).join("")};
 draw("all");document.querySelectorAll(".filters button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".filters button").forEach(x=>x.classList.remove("on"));b.classList.add("on");draw(b.dataset.c)})}
 const f=document.getElementById("quote");
-if(f)f.onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f));const er=f.querySelector(".err");const status=f.querySelector(".quote-status");
+if(f)f.onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f));const er=f.querySelector(".err");
 if(!d.name.trim()||!/^[6-9]\d{9}$/.test(d.phone.replace(/\D/g,"").slice(-10))){er.textContent="Enter your name and a valid 10-digit mobile number.";return}
-er.textContent="";status.textContent=`Thanks, ${d.name}. This website cannot send your request to Systech automatically yet. Please use the WhatsApp or phone contact above to reach the team.`};
+er.textContent="";window.location.assign(wa(`Quote request\nName: ${d.name}\nPhone: ${d.phone}\nPlace: ${d.type}\nCameras: ${d.count||"not sure"}\nMessage: ${d.msg}`))};
